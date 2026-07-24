@@ -1,7 +1,6 @@
 # Souradip Nath Academic Website
 
-Personal academic website built with Next/Vinext and deployed as a static-style
-Cloudflare Worker site.
+Personal academic website built with Next.js and ready to deploy on Vercel.
 
 ## Content
 
@@ -28,6 +27,4 @@ npm run build
 
 - `app/`: pages, shared components, global CSS, and data files
 - `public/`: static assets such as the profile image and favicon
-- `worker/`: Cloudflare Worker entry point used by Vinext
-- `build/`: Sites packaging helper
-- `.openai/hosting.json`: Sites hosting metadata
+- `public/`: static assets such as the profile image, CV, and favicon
